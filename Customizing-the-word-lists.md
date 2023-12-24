@@ -23,6 +23,27 @@ TBD
 ## Example Video
 TBD
 
+# Deleting words from a word list
+1. From the main window, click on the "View Word Lists" button _or_ click the "View Word Lists" menu item in the "File" menu _or_ use the CTRL+W shortcut.
+2. From the "Word Lists" dialog, select a list from either the left-side dropdown menu or right-side dropdown menu
+3. From either the left-side list or the right-side list, select the word(s) to be deleted.
+4. Click the "Delete Words" button.
+## Example Video
+TBD
+## Tips
+* Deleting words from a word list will cause the association with imported texts to also be deleted.
+* Re-adding a word deleted from a word list will not result in the text association to be recovered. Currently, this requires the text to be re-imported.
+
+# Adding words to a word list
+1. From the main window, click on the "View Word Lists" button _or_ click the "View Word Lists" menu item in the "File" menu _or_ use the CTRL+W shortcut.
+2. From the "Word Lists" dialog, select a list from either the left-side dropdown menu or right-side dropdown menu.
+3. From either the left-side or the right-side, click the "Add Word" button.
+4. Enter the kana of the word, click OK, enter the kanji of the word, and click OK.
+## Example Video
+TBD
+## Tips
+* Adding a word to a word list will not result in the word being associated with imported texts. Currently, this requires the texts to be re-imported.
+
 # Changing the word highlight color associated with a word list
 1. From the main window, click on the "View Word Lists" button _or_ click the "View Word Lists" menu item in the "File" menu _or_ use the CTRL+W shortcut.
 2. From the "Word Lists" dialog, select a list from either the left-side dropdown menu or right-side dropdown menu.
