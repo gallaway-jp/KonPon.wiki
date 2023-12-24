@@ -1,0 +1,34 @@
+# Creating a custom word list
+1. From the main window, click on the "View Word Lists" button _or_ click the "View Word Lists" menu item in the "File" menu _or_ use the CTRL+W shortcut.
+2. From the "Word Lists" dialog, click the "Add Custom List" button.
+3. Enter a name for the custom list and click OK.
+## Example Video
+TBD
+
+# Deleting a custom word list
+1. From the main window, click on the "View Word Lists" button _or_ click the "View Word Lists" menu item in the "File" menu _or_ use the CTRL+W shortcut.
+2. From the "Word Lists" dialog, click the "Delete Custom List" button.
+3. Select a custom word list to delete.
+4. Choose either to "Delete words contained in list" or "Move words to the below list" and in the case of "Move words to the below list," select a destination list from the dropdown menu.
+## Example Video
+TBD
+## Tips
+* The default lists "Unknown Word List" and "Known Word List" cannot be deleted.
+
+# Moving words to a different list
+1. From the main window, click on the "View Word Lists" button _or_ click the "View Word Lists" menu item in the "File" menu _or_ use the CTRL+W shortcut.
+2. From the "Word Lists" dialog, select a list from the left-side dropdown menu and select a second list from the right-side dropdown menu.
+3. From either the left-side list or the right-side list, select the word(s) to be moved to  the other list.
+4. Move the word(s) by clicking the arrow button that points towards the destination list.
+## Example Video
+TBD
+
+# Changing the word highlight color associated with a word list
+1. From the main window, click on the "View Word Lists" button _or_ click the "View Word Lists" menu item in the "File" menu _or_ use the CTRL+W shortcut.
+2. From the "Word Lists" dialog, select a list from either the left-side dropdown menu or right-side dropdown menu.
+3. Click the "Edit List Settings" button.
+4. Select a color from the dropdown menu and click OK.
+## Example Video
+TBD
+## Tips
+* Once a highlight color is set, words belonging to the list will appear highlighted when viewing a text and the word list's highlight checkbox is checked. (If the text is already opened, then uncheck and recheck the highlight checkbox to see the new highlight color.)
