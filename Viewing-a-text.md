@@ -16,7 +16,7 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/d2867f77-4a30-4975-bbe5-1
 2. Hover over a word in the text with the mouse.
 3. The kanji, kana, and belonging word list of the word will display as a tooltip.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/bdd569c2-891c-4b13-8680-ebc80ba936f2
 ## Tips
 * Words contained in the text that are not contained in any word list will not show word info.
 
