@@ -6,5 +6,5 @@
     * [File Settings](https://github.com/gallaway-jp/KonPon/wiki/File-Settings)
     * [UI Settings](https://github.com/gallaway-jp/KonPon/wiki/UI-Settings)
     * [Anki Settings](https://github.com/gallaway-jp/KonPon/wiki/Anki-Settings)
-    * [Restoring default settings and clearing KonPon data]()
+    * [Restoring default settings and clearing KonPon data](https://github.com/gallaway-jp/KonPon/wiki/Restoring-default-settings-and-clearing-KonPon-data)
 
