@@ -3,6 +3,8 @@
     * [Importing a Text](https://github.com/gallaway-jp/KonPon/wiki/Importing-a-Text)
     * [Customizing the word lists](https://github.com/gallaway-jp/KonPon/wiki/Customizing-the-word-lists)
     * [Viewing a text](https://github.com/gallaway-jp/KonPon/wiki/Viewing-a-text)
+  * [Tutorials - Anki-related Features](https://github.com/gallaway-jp/KonPon/wiki/Tutorials#anki-related-features)
+    * [Creating an Anki card from a word](https://github.com/gallaway-jp/KonPon/wiki/Creating-an-Anki-card-from-a-word)
   * [Tutorials - Settings](https://github.com/gallaway-jp/KonPon/wiki/Tutorials#settings)
     * [File Settings](https://github.com/gallaway-jp/KonPon/wiki/File-Settings)
     * [UI Settings](https://github.com/gallaway-jp/KonPon/wiki/UI-Settings)
