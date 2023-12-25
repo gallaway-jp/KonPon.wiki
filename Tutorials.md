@@ -4,7 +4,7 @@
 * [Viewing a text](https://github.com/gallaway-jp/KonPon/wiki/Viewing-a-text)
 
 # Settings
-* [File Settings]()
-* [GUI Settings]()
-* [Anki Settings]()
+* [File Settings](https://github.com/gallaway-jp/KonPon/wiki/File-Settings)
+* [UI Settings](https://github.com/gallaway-jp/KonPon/wiki/UI-Settings)
+* [Anki Settings](https://github.com/gallaway-jp/KonPon/wiki/Anki-Settings)
 * [Restoring default settings and clearing KonPon data]()
