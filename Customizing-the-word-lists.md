@@ -2,6 +2,7 @@
 1. From the main window, click on the "View Word Lists" button _or_ click the "View Word Lists" menu item in the "File" menu _or_ use the CTRL+W shortcut.
 2. From the "Word Lists" dialog, click the "Add Custom List" button.
 3. Enter a name for the custom list and click OK.
+4. The created custom word list can be viewed by selecting it from either the left-side dropdown menu or right-side dropdown menu.
 ## Example Video
 https://github.com/gallaway-jp/KonPon/assets/105543156/573cce48-fc85-46e1-a2c4-18dd28cdec96
 
