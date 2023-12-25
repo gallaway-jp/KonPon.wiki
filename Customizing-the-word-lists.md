@@ -3,7 +3,7 @@
 2. From the "Word Lists" dialog, click the "Add Custom List" button.
 3. Enter a name for the custom list and click OK.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/573cce48-fc85-46e1-a2c4-18dd28cdec96
 
 # Deleting a custom word list
 1. From the main window, click on the "View Word Lists" button _or_ click the "View Word Lists" menu item in the "File" menu _or_ use the CTRL+W shortcut.
