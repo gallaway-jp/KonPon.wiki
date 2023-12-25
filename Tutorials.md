@@ -3,6 +3,9 @@
 * [Customizing the word lists](https://github.com/gallaway-jp/KonPon/wiki/Customizing-the-word-lists)
 * [Viewing a text](https://github.com/gallaway-jp/KonPon/wiki/Viewing-a-text)
 
+# Anki-related Features
+* [Creating an Anki card from a word](https://github.com/gallaway-jp/KonPon/wiki/Creating-an-Anki-card-from-a-word)
+
 # Settings
 * [File Settings](https://github.com/gallaway-jp/KonPon/wiki/File-Settings)
 * [UI Settings](https://github.com/gallaway-jp/KonPon/wiki/UI-Settings)
