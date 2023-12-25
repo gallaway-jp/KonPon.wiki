@@ -12,7 +12,7 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/573cce48-fc85-46e1-a2c4-1
 3. Select a custom word list to delete.
 4. Choose either to "Delete words contained in list" or "Move words to the below list" and in the case of "Move words to the below list," select a destination list from the dropdown menu.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/4c7367b7-1f44-4742-b917-3d614f23f73f
 ## Tips
 * The default lists "Unknown Word List" and "Known Word List" cannot be deleted.
 
