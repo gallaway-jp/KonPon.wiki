@@ -1,5 +1,32 @@
 # Opening an imported text
-1. From the main window, double click on an imported text.
+1. From the main window, double click on an imported text _or_ click once on an imported text and then click the "View Text" button.
+2. Use the scroll bar to view more of the current "page" (<=50 lines per page). Change pages by either entering a page number in the page number box _or_ use the "<" and ">" buttons to move to the previous and next pages respectively.
+## Example Video
+TBD
+
+# Highlighting words
+1. From the main window, double click on an imported text _or_ click once on an imported text and then click the "View Text" button.
+2. To toggle highlighting of words in the Unknown Words List, check or uncheck the "Highlight Unknown Words" checkbox. To toggle highlighting of words in the Known Words List, check or uncheck the "Highlight Known Words" checkbox. To toggle highlighting of words in a custom word list, click the "Highlight Words From Custom List" button, and toggle the checkbox of the custom word list to highlight.
 ## Example Video
 TBD
 ## Tips
+* By default, word lists do not have a highlight color set. In order to set a highlight color, see [Changing the word highlight color associated with a word list](https://github.com/gallaway-jp/KonPon/wiki/Customizing-the-word-lists#changing-the-word-highlight-color-associated-with-a-word-list).
+
+# Peeking at word info
+1. From the main window, double click on an imported text _or_ click once on an imported text and then click the "View Text" button.
+2. Hover over a word in the text with the mouse.
+3. The kanji, kana, and belonging word list of the word will display as a tooltip.
+## Example Video
+TBD
+## Tips
+* Words contained in the text that are not contained in any word list will not show word info.
+
+# Viewing word info
+1. From the main window, double click on an imported text _or_ click once on an imported text and then click the "View Text" button.
+2. Double click a word in the text.
+3. From here, you can open a text that contains the word by clicking on the name of the text, copy the word info by clicking "Copy Word Info" button, view and edit the word's notes by clicking the "Show More" button, or create an Anki card by clicking the "Create Anki Card" button.
+## Example Video
+TBD
+## Tips
+* Words contained in the text that are not contained in any word list will not show word info.
+* Word info can also be opened from the word list dialog.
