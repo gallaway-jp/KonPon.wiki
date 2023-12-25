@@ -3,5 +3,8 @@
     * [Importing a Text](https://github.com/gallaway-jp/KonPon/wiki/Importing-a-Text)
     * [Customizing the word lists](https://github.com/gallaway-jp/KonPon/wiki/Customizing-the-word-lists)
     * [Viewing a text](https://github.com/gallaway-jp/KonPon/wiki/Viewing-a-text)
-
+    * [File Settings](https://github.com/gallaway-jp/KonPon/wiki/File-Settings)
+    * [UI Settings](https://github.com/gallaway-jp/KonPon/wiki/UI-Settings)
+    * [Anki Settings](https://github.com/gallaway-jp/KonPon/wiki/Anki-Settings)
+    * [Restoring default settings and clearing KonPon data]()
 
