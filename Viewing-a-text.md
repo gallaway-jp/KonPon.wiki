@@ -7,7 +7,7 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/ec353c0d-4d6e-455f-87c3-4
 1. From the main window, double click on an imported text _or_ click once on an imported text and then click the "View Text" button.
 2. To toggle highlighting of words in the Unknown Words List, check or uncheck the "Highlight Unknown Words" checkbox. To toggle highlighting of words in the Known Words List, check or uncheck the "Highlight Known Words" checkbox. To toggle highlighting of words in a custom word list, click the "Highlight Words From Custom List" button, and toggle the checkbox of the custom word list to highlight.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/d2867f77-4a30-4975-bbe5-1775c437f14d
 ## Tips
 * By default, word lists do not have a highlight color set. In order to set a highlight color, see [Changing the word highlight color associated with a word list](https://github.com/gallaway-jp/KonPon/wiki/Customizing-the-word-lists#changing-the-word-highlight-color-associated-with-a-word-list).
 
