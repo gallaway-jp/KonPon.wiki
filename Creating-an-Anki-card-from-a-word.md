@@ -1,3 +1,8 @@
+# Preparing Anki Connect
+1. Make sure you have [Anki](https://apps.ankiweb.net/) and [Anki Connect](https://ankiweb.net/shared/info/2055492159) installed on your computer.
+2. Set the appropriate [Anki Connect settings](https://github.com/gallaway-jp/KonPon/wiki/Anki-Settings) in KonPon.
+3. Launch Anki.
+
 # Selecting a word via a text
 1. From the main window, double click on an imported text or click once on an imported text and then click the "View Text" button.
 2. Double click on a word within the text.
@@ -25,6 +30,7 @@ TBD
 TBD
 ## Tips
 * In order for KonPon to retrieve note type and deck type data, please launch Anki before opening the "Anki Card Creation" dialog.
+* In order for Anki to create a new card, please launch Anki before pressing the "Send to Anki" button.
 * Text can be formatted by clicking on the buttons below "Note Type" and "Deck Type."
 
 
