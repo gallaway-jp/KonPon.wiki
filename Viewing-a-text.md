@@ -25,7 +25,7 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/bdd569c2-891c-4b13-8680-e
 2. Double click a word in the text.
 3. From here, you can open a text that contains the word by clicking on the name of the text, copy the word info by clicking "Copy Word Info" button, view and edit the word's notes by clicking the "Show More" button, or create an Anki card by clicking the "Create Anki Card" button.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/3c02361a-baec-46f8-8024-342619dc66e7
 ## Tips
 * Words contained in the text that are not contained in any word list will not show word info.
 * Word info can also be opened from the word list dialog.
