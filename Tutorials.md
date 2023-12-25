@@ -7,3 +7,4 @@
 * [File Settings]()
 * [GUI Settings]()
 * [Anki Settings]()
+* [Restoring default settings and Clearing KonPon data]()
