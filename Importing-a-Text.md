@@ -3,7 +3,7 @@
 2. From the "Open Text" dialog, select the text to be imported and click the "Open" button.
 3. Wait until the imported text appears in the main window's text list.
 # Example Video
-https://github.com/gallaway-jp/KonPon/assets/105543156/9b578392-6bb0-4ca7-959e-ea32f967ec37
+https://github.com/gallaway-jp/KonPon/assets/105543156/3a65eae6-8fe9-440b-9d69-dae019919ac9
 # Tips
 * Currently, only utf8-encoded texts are supported.
 * It is recommended to remove any ruby or furigana in the original text before importing.
