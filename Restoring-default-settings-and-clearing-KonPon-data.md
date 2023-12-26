@@ -15,3 +15,7 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/a4afa394-ea7b-4dfa-afae-c
 ## Tips
 * On Windows, the registry data related to KonPon settings will be cleared upon exit of KonPon.
 * All contents inside the "KonPonData" folder in the workspace directory will be destroyed upon exit of KonPon.
+
+
+***
+[日本語版はこちら](https://github.com/gallaway-jp/KonPon/wiki/デフォルト設定へのリセットとKonPonデータのクリア)
