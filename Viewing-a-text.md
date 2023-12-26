@@ -29,3 +29,7 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/3c02361a-baec-46f8-8024-3
 ## Tips
 * Words contained in the text that are not contained in any word list will not show word info.
 * Word info can also be opened from the word list dialog.
+
+
+***
+[日本語版はこちら](https://github.com/gallaway-jp/KonPon/wiki/テキストを閲覧)
