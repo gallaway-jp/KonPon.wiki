@@ -4,7 +4,7 @@
 3. Choose a theme from the "Theme" dropdown menu.
 4. Click the Apply _or_ OK button in order to apply changes.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/5bf2a58e-2279-4868-8609-470094be1749
 ## Tips
 * The "Default" setting will set the app theme to the same as the system theme (light or dark).
 * KonPon windows may have their top bars not properly adjust to the new theme until receiving focus and/or being reopened.
