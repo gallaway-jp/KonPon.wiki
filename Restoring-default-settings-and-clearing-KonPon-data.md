@@ -3,6 +3,7 @@
 2. Click the "Restore Defaults" button.
 3. Click the Apply _or_ OK button in order to apply changes.
 ## Example Video
+https://github.com/gallaway-jp/KonPon/assets/105543156/32fdf1ea-b5b5-4da9-bd47-789b9db1c219
 
 # Clearing KonPon data
 1. From the main window, click the "Tools" menu and then click the "Settings" menu item _or_ use the CTRL+T shortcut.
