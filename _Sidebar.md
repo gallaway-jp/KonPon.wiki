@@ -14,7 +14,7 @@
 * [ホーム](https://github.com/gallaway-jp/KonPon/wiki/ホーム)
   * [チュートリアル - はじめに](https://github.com/gallaway-jp/KonPon/wiki/チュートリアル#はじめに)
     * [テキストをインポート](https://github.com/gallaway-jp/KonPon/wiki/テキストをインポート)
-    * [言葉リストをカストマイズ](https://github.com/gallaway-jp/KonPon/wiki/Customizing-the-word-lists)
+    * [言葉リストをカストマイズ](https://github.com/gallaway-jp/KonPon/wiki/言葉リストをカストマイズ)
     * [テキストを閲覧](https://github.com/gallaway-jp/KonPon/wiki/Viewing-a-text)
   * [チュートリアル - 暗記アプリ関連の機能](https://github.com/gallaway-jp/KonPon/wiki/チュートリアル#暗記アプリ関連の機能)
     * [言葉から暗記アプリのカードを作成](https://github.com/gallaway-jp/KonPon/wiki/言葉から暗記アプリのカードを作成)
