@@ -34,3 +34,5 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/b6cb004e-016f-49ef-b0a1-c
 * Text can be formatted by clicking on the buttons below "Note Type" and "Deck Type."
 
 
+***
+[日本語版はこちら](https://github.com/gallaway-jp/KonPon/wiki/言葉から暗記アプリのカードを作成)
