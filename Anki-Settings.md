@@ -14,8 +14,6 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/f605502d-7152-4e18-a60c-f
 2. Select the "Anki" tab in the Settings window.
 3. Enter the Anki Connect bind address into the "Bind Address" textbox.
 4. Click the Apply _or_ OK button in order to apply changes.
-## Example Video
-TBD
 ## Tips
 * If the Anki Connect settings in Anki are the default settings, this setting does not need to be changed from the default.
 
@@ -24,7 +22,5 @@ TBD
 2. Select the "Anki" tab in the Settings window.
 3. Enter the Anki Connect bind port into the "Bind Port" textbox.
 4. Click the Apply _or_ OK button in order to apply changes.
-## Example Video
-TBD
 ## Tips
 * If the Anki Connect settings in Anki are the default settings, this setting does not need to be changed from the default.
