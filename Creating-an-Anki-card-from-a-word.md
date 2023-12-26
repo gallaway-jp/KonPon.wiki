@@ -8,7 +8,7 @@
 2. Double click on a word within the text.
 3. From the "Word Info" dialog, click the "Create Anki Card" button.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/eaa708d5-b08b-4db0-9c32-52c67cb03841
 
 # Selecting a word via a word list
 1. From the main window, click on the "View Word Lists" button or click the "View Word Lists" menu item in the "File" menu or use the CTRL+W shortcut.
