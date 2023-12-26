@@ -8,3 +8,7 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/3a65eae6-8fe9-440b-9d69-d
 * Currently, only utf8-encoded texts are supported.
 * It is recommended to remove any ruby or furigana in the original text before importing.
 * The larger the text, the longer the time it takes to import.
+
+
+***
+[日本語版はこちら](https://github.com/gallaway-jp/KonPon/wiki/テキストをインポート)
