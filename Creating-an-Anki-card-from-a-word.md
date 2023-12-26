@@ -16,7 +16,7 @@ TBD
 3. Double click on a word within a list.
 4. From the "Word Info" dialog, click the "Create Anki Card" button.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/4c5e67ab-bdd8-433b-ad6d-cf39d11a2667
 
 # Creating an Anki card using the note types and deck types retrieved from Anki
 1. Navigate to the "Anki Card Creation" dialog by following one of the above methods.
