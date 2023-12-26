@@ -27,7 +27,7 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/4c5e67ab-bdd8-433b-ad6d-c
 6. Insert Kana, Kanji, or Pitch Accents of the word into a note field by clicking the "Add to Field" button, selecting a field from the list, and clicking Apply.
 7. Click the "Send to Anki" button to create the new card in Anki.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/b6cb004e-016f-49ef-b0a1-c1038b4fca58
 ## Tips
 * In order for KonPon to retrieve note type and deck type data, please launch Anki before opening the "Anki Card Creation" dialog.
 * In order for Anki to create a new card, please launch Anki before pressing the "Send to Anki" button.
