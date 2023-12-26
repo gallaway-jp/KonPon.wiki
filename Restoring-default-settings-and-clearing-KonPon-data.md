@@ -11,7 +11,7 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/32fdf1ea-b5b5-4da9-bd47-7
 3. Click the "Yes" button in the "Clearing Data" dialog to confirm.
 4. Close KonPon.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/a4afa394-ea7b-4dfa-afae-c3d5195d14b8
 ## Tips
 * On Windows, the registry data related to KonPon settings will be cleared upon exit of KonPon.
 * All contents inside the "KonPonData" folder in the workspace directory will be destroyed upon exit of KonPon.
