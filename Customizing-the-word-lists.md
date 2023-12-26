@@ -30,7 +30,7 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/8f92b60e-7d22-4022-b114-a
 3. From either the left-side list or the right-side list, select the word(s) to be deleted.
 4. Click the "Delete Words" button.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/2a581e36-8a28-4a6b-b011-bf8294b48410
 ## Tips
 * Deleting words from a word list will cause the association with imported texts to also be deleted.
 * Re-adding a word deleted from a word list will not result in the text association to be recovered. Currently, this requires the text to be re-imported.
