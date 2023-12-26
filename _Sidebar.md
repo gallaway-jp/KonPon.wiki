@@ -11,6 +11,17 @@
     * [Anki Settings](https://github.com/gallaway-jp/KonPon/wiki/Anki-Settings)
     * [Restoring default settings and clearing KonPon data](https://github.com/gallaway-jp/KonPon/wiki/Restoring-default-settings-and-clearing-KonPon-data)
 
-* [ホーム](https://github.com/gallaway-jp/KonPon/wiki/%E3%83%9B%E3%83%BC%E3%83%A0)
+* [ホーム](https://github.com/gallaway-jp/KonPon/wiki/ホーム)
   * [チュートリアル - はじめに](https://github.com/gallaway-jp/KonPon/wiki/チュートリアル#はじめに)
+    * [テキストをインポート](https://github.com/gallaway-jp/KonPon/wiki/テキストをインポート)
+    * [言葉リストをカストマイズ](https://github.com/gallaway-jp/KonPon/wiki/Customizing-the-word-lists)
+    * [テキストを閲覧](https://github.com/gallaway-jp/KonPon/wiki/Viewing-a-text)
+  * [チュートリアル - 暗記アプリ関連の機能](https://github.com/gallaway-jp/KonPon/wiki/チュートリアル#暗記アプリ関連の機能)
+    * [言葉から暗記アプリのカードを作成](https://github.com/gallaway-jp/KonPon/wiki/言葉から暗記アプリのカードを作成)
+  * [チュートリアル - 設定](https://github.com/gallaway-jp/KonPon/wiki/チュートリアル#設定)
+    * [ファイルの設定](https://github.com/gallaway-jp/KonPon/wiki/ファイルの設定)
+    * [見た目の設定](https://github.com/gallaway-jp/KonPon/wiki/見た目の設定)
+    * [暗記アプリの設定](https://github.com/gallaway-jp/KonPon/wiki/暗記アプリの設定)
+    * [デフォルト設定へのリセットとKonPonデータのクリア](https://github.com/gallaway-jp/KonPon/wiki/デフォルト設定へのリセットとKonPonデータのクリア)
+
 
