@@ -22,7 +22,7 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/4c7367b7-1f44-4742-b917-3
 3. From either the left-side list or the right-side list, select the word(s) to be moved to  the other list.
 4. Move the word(s) by clicking the arrow button that points towards the destination list.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/8f92b60e-7d22-4022-b114-a1295c6cf94d
 
 # Deleting words from a word list
 1. From the main window, click on the "View Word Lists" button _or_ click the "View Word Lists" menu item in the "File" menu _or_ use the CTRL+W shortcut.
