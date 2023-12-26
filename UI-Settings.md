@@ -15,6 +15,6 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/5bf2a58e-2279-4868-8609-4
 3. Choose a language from the "Language" dropdown menu.
 4. Click the Apply _or_ OK button in order to apply changes.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/92a32324-0d5b-4a82-a7c0-c764e688dde6
 ## Tips
 * The "Default" setting will set the app language to the same as the system language.
