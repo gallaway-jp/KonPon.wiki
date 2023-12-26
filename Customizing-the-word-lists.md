@@ -41,7 +41,7 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/2a581e36-8a28-4a6b-b011-b
 3. From either the left-side or the right-side, click the "Add Word" button.
 4. Enter the kana of the word, click OK, enter the kanji of the word, and click OK.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/4df491cb-2f02-4335-ba91-97c6a346f840
 ## Tips
 * Adding a word to a word list will not result in the word being associated with imported texts. Currently, this requires the texts to be re-imported.
 
