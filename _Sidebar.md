@@ -11,3 +11,6 @@
     * [Anki Settings](https://github.com/gallaway-jp/KonPon/wiki/Anki-Settings)
     * [Restoring default settings and clearing KonPon data](https://github.com/gallaway-jp/KonPon/wiki/Restoring-default-settings-and-clearing-KonPon-data)
 
+* [ホーム](https://github.com/gallaway-jp/KonPon/wiki/%E3%83%9B%E3%83%BC%E3%83%A0)
+  * [Tutorials - Getting Started](https://github.com/gallaway-jp/KonPon/wiki/Tutorials#getting-started)
+
