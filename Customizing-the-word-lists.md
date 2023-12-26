@@ -51,6 +51,6 @@ https://github.com/gallaway-jp/KonPon/assets/105543156/4df491cb-2f02-4335-ba91-9
 3. Click the "Edit List Settings" button.
 4. Select a color from the dropdown menu and click OK.
 ## Example Video
-TBD
+https://github.com/gallaway-jp/KonPon/assets/105543156/2f4888d3-d0bc-46d6-820c-cbf762fef8f9
 ## Tips
 * Once a highlight color is set, words belonging to the list will appear highlighted when viewing a text and the word list's highlight checkbox is checked. (If the text is already opened, then uncheck and recheck the highlight checkbox to see the new highlight color.)
